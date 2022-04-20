@@ -1,4 +1,6 @@
-## Monday, 18 April 2022:
+<details>
+  <summary>Monday, 18 April 2022</summary>
+<br/>
 
 **Attendees**: Valentina, Priyanshi, Meha, Ines
 
@@ -24,3 +26,4 @@
 * ECE324 lectures + assignments (specifically assignment 5)
 * Look for papers on NLP and curiosity
 * Update GitHub
+</details>

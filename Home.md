@@ -1,1 +1,1 @@
-This wiki is meant to track our progress as we work on _**Generating Curiosity using Natural Language Processing**_.
+This wiki is meant to track our progress as we work on _**Generating Curiosity using Natural Language Processing**_. Use the sidebar to navigate to the page of your choosing!

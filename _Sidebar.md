@@ -7,4 +7,9 @@
 # Background Research
 
 [Task Board](https://github.com/orgs/Team-Curiosity-2022/projects/1/views/2)
-[Notes](Background-Research-Notes)
+
+## Research Notes:
+- [Meha's Research Notes](Meha-Research-Notes)
+- [Valentina's Research Notes](Valentina-Research-Notes)
+- [Ines's Research Notes](Ines-Research-Notes)
+- [Priyanshi's Research Notes](Priyanshi-Research-Notes)

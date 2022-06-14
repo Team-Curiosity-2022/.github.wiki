@@ -5,7 +5,7 @@
 **Attendees**: Valentina, Priyanshi, Meha, Ines
 
 **Updates**:
-* Set up the wiki and  
+* Set up the wiki and task boards
 
 **Agenda** :
 * Catch up with each other's progress 

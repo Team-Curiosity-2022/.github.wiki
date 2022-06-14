@@ -1,4 +1,25 @@
 <details>
+  <summary>Tuesday, 14 June 2022</summary>
+<br/>
+
+**Attendees**: Valentina, Priyanshi, Meha, Ines
+
+**Updates**:
+* Set up the wiki and  
+
+**Agenda** :
+* Catch up with each other's progress 
+* Create a rough plan for the project timeline 
+
+**Meeting Notes**:
+* Everyone took different approaches to doing background research 
+* Created a rough timeline for the project
+
+**Next Steps:**
+* We will continue working on our background research 
+</details>
+
+<details>
   <summary>Monday, 18 April 2022</summary>
 <br/>
 

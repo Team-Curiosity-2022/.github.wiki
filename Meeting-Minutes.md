@@ -17,6 +17,7 @@
 
 **Next Steps:**
 * We will continue working on our background research 
+* Determine expectations for model and dataset during summer meeting with Prof. Rose
 </details>
 
 <details>

@@ -1,7 +1,5 @@
 # Admin 
 
-[Timeline](Timeline)
-
 [Meeting Minutes](Meeting-Minutes)
 
 [All Task Boards](https://github.com/orgs/Team-Curiosity-2022/projects?type=beta)

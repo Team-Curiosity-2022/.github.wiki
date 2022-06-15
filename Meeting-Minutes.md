@@ -28,7 +28,7 @@
   * Hugging Face: https://huggingface.co/
     * Transformers: https://huggingface.co/docs/transformers/index
     * Spaces (has a lot of models that can be easily tried): https://huggingface.co/spaces
-    * Gradio (classify pictures): https://gradio.app/
+  * Gradio (classify pictures): https://gradio.app/
 * Consider creating at least part of the dataset, not just finding one
 * Question -> Answer -> Question (this second question is the one we are most interested in, to demonstrate curiosity)
 

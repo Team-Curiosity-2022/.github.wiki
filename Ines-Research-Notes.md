@@ -17,6 +17,9 @@ Why this paper is relevant: provides insight into automatic creation of relevant
 * counselor-client dialogue context content is augmented by applying part-of-speech tagging using Stanford CoreNLP & English WordNet to produce rephrased utterances
 * datasets used include the Motivational Counselling dataset which includes 276 conversations between therapists and patients and the Alexander Street Dataset which boasts 400 psychotherapy videos
 
+### [Ask to Learn: A Study on Curiosity-driven Question Generation](https://arxiv.org/abs/1911.03350)
+Why this paper is relevant: sought to generate questions that enrich knowledge or clarify aspects of previous dialogue (hence curiosity-driven). Authors created their own data, which can be useful example for us.
+
 ### Existing Datasets
 * Motivational Counselling dataset 
   * collection of 276 counselling dialogues, including the topic of smoking cessation

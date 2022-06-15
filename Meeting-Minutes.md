@@ -1,5 +1,5 @@
 <details>
-  <summary>Wednesday, 15 June 2022</summary>
+  <summary>Wednesday, 15 June 2022 (with Prof. Rose)</summary>
 <br/>
 
 **Attendees**: Prof. Rose, Valentina, Priyanshi, Meha, Ines

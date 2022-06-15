@@ -1,7 +1,7 @@
 <table>
     <tbody align="center">
         <tr>
-            <td style="color:red">
+            <td>
                 <p>
                     <span>Month</span></p>
             </td>

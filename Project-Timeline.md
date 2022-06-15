@@ -7,7 +7,7 @@
             </td>
             <td>
                 <p>
-                    <span>Deliverable</span></p>
+                    <span>Deliverables</span></p>
             </td>
             <td colspan="2">
                 <p>

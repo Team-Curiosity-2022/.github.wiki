@@ -1,4 +1,44 @@
 <details>
+  <summary>Wednesday, 15 June 2022</summary>
+<br/>
+
+**Attendees**: Prof.Rose, Valentina, Priyanshi, Meha, Ines
+
+**Updates**:
+* Set up the wiki, task boards, timeline
+
+**Agenda** :
+* Show Prof. Rose our wiki and timeline
+* Revise a rough plan for the project timeline
+
+**Meeting Notes**:
+* Our current timeline has a dataset and then a model stage, Prof. Rose suggested we do those things in parallel
+* There is the GPT-3 and other models that are able to talk given a prompt
+* Look at a [paper](https://arxiv.org/abs/2005.14165) for GPT-3 about few-shot learning 
+* Some other articles and papers related:
+  * https://www.nytimes.com/2022/04/15/magazine/ai-language.html
+  * https://www.nytimes.com/2020/11/24/science/artificial-intelligence-ai-gpt3.html
+* Ones of these models could do curiosity, it could be a quick place to start with this as it does not require much data
+* Reading papers tips:
+  * read the title, and see if that makes sense 
+  * then try the abstract
+  * then try the introduction
+  * might not want to read everything, read relevant parts 
+* Learn as much on the NLP side before the term starts:
+  * Hugging Face: https://huggingface.co/
+    * Transformers: https://huggingface.co/docs/transformers/index
+    * Spaces (has a lot of models that can be easily tried): https://huggingface.co/spaces
+    * Gradio (classify pictures): https://gradio.app/
+* Consider creating at least part of the dataset, not just finding one
+* Question -> Answer -> Question (this second question is the one we are most interested in, to demonstrate curiosity)
+
+**Next Steps:**
+* We will continue working on our background research and learning about NLP 
+* Set some concrete goals for the summer 
+* Decide another time to meet with Prof. Rose during the summer to show our research 
+</details>
+
+<details>
   <summary>Tuesday, 14 June 2022</summary>
 <br/>
 

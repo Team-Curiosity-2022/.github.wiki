@@ -1,7 +1,7 @@
 ### Table of Contents:
-* #### [Related Works](#Related-Works)
-* #### [Existing Datasets](#Existing-Datasets)
-* #### [Additional Resources](#Additional-Resources)
+* #### [Related Works](#related-works-1)
+* #### [Existing Datasets](#existing-datasets-1)
+* #### [Additional Resources](#additional-resources-1)
 ***
 
 ### Related Works
@@ -36,7 +36,7 @@ liking: people who ask more questions, particularly follow-up questions, are bet
    -  asking questions makes a person appear more understanding, validating, and caring 
    -  these findings are based on a series of experiments conducted in the context of a speed dating
    -  classified questions in the following categories: follow-up, full-switch, partial switch, mirror, rhetorical, and introductory (pg.10)
- ![Screen Shot 2022-06-14 at 11 04 50 PM](https://user-images.githubusercontent.com/49126997/173728013-7d74e044-2255-476a-a7b7-3c6dd460a6e9.png)
+      -  ![Screen Shot 2022-06-14 at 11 04 50 PM](https://user-images.githubusercontent.com/49126997/173728013-7d74e044-2255-476a-a7b7-3c6dd460a6e9.png)
       -  follow-up questions resulted in increased responsiveness and liking more than any other type of question 
 
 -  [#MeTooMaastricht: Building a chatbot to assist

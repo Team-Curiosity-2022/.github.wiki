@@ -1,7 +1,7 @@
-## Table of Contents:
-* ### [Related Works](#Related-Works)
-* ### [Existing Datasets](#Existing-Datasets)
-* ### [Additional Resources](#Additional-Resources)
+### Table of Contents:
+* #### [Related Works](#Related-Works)
+* #### [Existing Datasets](#Existing-Datasets)
+* #### [Additional Resources](#Additional-Resources)
 ***
 
 ### Related Works
@@ -41,7 +41,6 @@ liking: people who ask more questions, particularly follow-up questions, are bet
 
 -  [#MeTooMaastricht: Building a chatbot to assist
 survivors of sexual harassment](https://arxiv.org/pdf/1909.02809.pdf)
--  
  
 ### Existing Datasets
 -  [The Standford Question Answering Dataset (SQuAD)](https://rajpurkar.github.io/SQuAD-explorer/)

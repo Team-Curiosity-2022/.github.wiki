@@ -2,7 +2,7 @@
   <summary>Wednesday, 15 June 2022</summary>
 <br/>
 
-**Attendees**: Prof.Rose, Valentina, Priyanshi, Meha, Ines
+**Attendees**: Prof. Rose, Valentina, Priyanshi, Meha, Ines
 
 **Updates**:
 * Set up the wiki, task boards, timeline

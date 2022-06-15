@@ -18,7 +18,10 @@ Why this paper is relevant: provides insight into automatic creation of relevant
 * datasets used include the Motivational Counselling dataset which includes 276 conversations between therapists and patients and the Alexander Street Dataset which boasts 400 psychotherapy videos
 
 ### [Ask to Learn: A Study on Curiosity-driven Question Generation](https://arxiv.org/abs/1911.03350)
-Why this paper is relevant: sought to generate questions that enrich knowledge or clarify aspects of previous dialogue (hence curiosity-driven). Authors created their own data, which can be useful example for us.
+Why this paper is relevant: sought to generate questions that enrich knowledge or clarify aspects of previous dialogue (hence curiosity-driven). Authors created their own data, which can be useful example for us
+
+### ["What makes a question inquisitive?" A Study on Type-Controlled Inquisitive Question Generation](https://arxiv.org/abs/2205.08056)
+Why this paper is relevant: investigates the creation of deeper inquisitive questions based on an inquisitive question dataset
 
 ### Existing Datasets
 * Motivational Counselling dataset 

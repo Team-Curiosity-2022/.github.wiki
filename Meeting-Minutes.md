@@ -35,6 +35,7 @@
 **Next Steps:**
 * We will continue working on our background research and learning about NLP 
 * Set some concrete goals for the summer 
+* Update the timeline 
 * Decide another time to meet with Prof. Rose during the summer to show our research 
 </details>
 

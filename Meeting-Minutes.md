@@ -1,4 +1,35 @@
 <details>
+  <summary>Saturday, 18 June 2022 (with Prof. Rose)</summary>
+<br/>
+
+**Attendees**: Valentina, Priyanshi, Meha, Ines
+
+**Updates**:
+* n/a
+
+**Agenda** :
+* Set some concrete goals for the summer 
+* Update the timeline 
+* Decide another time to meet with Prof. Rose during the summer to show our research 
+
+**Meeting Notes**:
+* Being more strict in our internal meeting so we are wasting time during and in planning it 
+  * bi-weekly meetings during the summer to catch up and explain our progress to team
+  * Valentina set up bi-weekly meetings on zoom, July 8th - Sept 9th
+* meeting with Prof. Rose on Aug 1st 
+  * try leading the meeting more so 
+  * send Prof. Rose an agenda and list of questions a week in advance to make sure meetings are more structured
+* created more concrete goals, will work in 2 week sprints and make new goals during internal meeting
+
+**Next Steps:**
+* work on our goals on our tasks 
+* meet on July 8th 
+* Priyanshi will fix the timeline 
+* Valentina will send the email to Prof. Rose for next meeting in August
+
+</details>
+
+<details>
   <summary>Wednesday, 15 June 2022 (with Prof. Rose)</summary>
 <br/>
 

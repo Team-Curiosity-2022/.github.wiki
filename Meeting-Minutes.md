@@ -1,3 +1,5 @@
+<p>* indicates meetings with Prof. Rose, the rest are internal team meetings</p>
+
 <details>
   <summary>Saturday, 18 June 2022</summary>
 <br/>
@@ -31,7 +33,7 @@
 </details>
 
 <details>
-  <summary>Wednesday, 15 June 2022 (with Prof. Rose)</summary>
+  <summary>Wednesday, 15 June 2022 *</summary>
 <br/>
 
 **Attendees**: Prof. Rose, Valentina, Priyanshi, Meha, Ines

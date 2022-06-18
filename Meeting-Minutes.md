@@ -20,6 +20,7 @@
   * try leading the meeting more so we are using the time productively
   * send Prof. Rose an agenda and list of questions a week in advance to make sure meetings are more structured
 * created more concrete goals, will work in 2 week sprints and make new goals during internal meeting
+  * all to-do items should be completed during the 2 week, backlog will be addressed during meeting to plan the next sprint
 
 **Next Steps:**
 * work on our goals on our tasks 

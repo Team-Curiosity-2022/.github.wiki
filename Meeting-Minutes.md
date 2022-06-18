@@ -17,7 +17,7 @@
   * bi-weekly meetings during the summer to catch up and explain our progress to team
   * Valentina set up bi-weekly meetings on zoom, July 8th - Sept 9th
 * meeting with Prof. Rose on Aug 1st 
-  * try leading the meeting more so 
+  * try leading the meeting more so we are using the time productively
   * send Prof. Rose an agenda and list of questions a week in advance to make sure meetings are more structured
 * created more concrete goals, will work in 2 week sprints and make new goals during internal meeting
 

@@ -5,7 +5,7 @@
 ***
 
 ### Related Works
-### [Counseling-Style Reflection Generation Using Generative Pretrained Transformers with Augmented Context](https://aclanthology.org/2020.sigdial-1.2.pdf)
+#### [Counseling-Style Reflection Generation Using Generative Pretrained Transformers with Augmented Context](https://aclanthology.org/2020.sigdial-1.2.pdf)
 Why this paper is relevant: provides insight into automatic creation of relevant and inquisitive reflections/responses to a patient's statements which elicit the continuation of the conversation 
 * Based on a dialogue between a client and a therapist, develops a reflection from the therapist's perspective
 * model built using generative pretrained transformer architecture
@@ -17,7 +17,7 @@ Why this paper is relevant: provides insight into automatic creation of relevant
 * counselor-client dialogue context content is augmented by applying part-of-speech tagging using Stanford CoreNLP & English WordNet to produce rephrased utterances
 * datasets used include the Motivational Counselling dataset which includes 276 conversations between therapists and patients and the Alexander Street Dataset which boasts 400 psychotherapy videos
 
-### [Ask to Learn: A Study on Curiosity-driven Question Generation](https://arxiv.org/abs/1911.03350)
+#### [Ask to Learn: A Study on Curiosity-driven Question Generation](https://arxiv.org/abs/1911.03350)
 Why this paper is relevant: sought to generate questions that enrich knowledge or clarify aspects of previous dialogue (hence curiosity-driven). Authors created their own data, which can be useful example for us
 * typically, question generation (QG) is seen as the other side of question-answer generation i.e. given a text with an answer, generate the question that corresponds to it
 * in the case of this paper, want to generate questions that are driven by a want to enrich knowledge or clarify an aspect of previously seen text thereby inferring something that was not clearly in the text
@@ -27,7 +27,7 @@ Why this paper is relevant: sought to generate questions that enrich knowledge o
 * SQuAD was transformed into a conversation appropriate dataset by imposing a constraint which acted as a filter on the dataset using Named Entity Recognition (NER), thus allowing for context to be available in the text (context allows for inquisitive questions)
 * a Transformer architecture was used for the model
 
-### ["What makes a question inquisitive?" A Study on Type-Controlled Inquisitive Question Generation](https://arxiv.org/abs/2205.08056)
+#### ["What makes a question inquisitive?" A Study on Type-Controlled Inquisitive Question Generation](https://arxiv.org/abs/2205.08056)
 Why this paper is relevant: investigates the creation of deeper inquisitive questions based on an inquisitive question dataset
 
 ### Existing Datasets

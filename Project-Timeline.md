@@ -42,7 +42,7 @@
                 <p>August</p>
             </td>
             <td rowspan="4">
-                <p>Dataset</p>
+                <p>Dataset & Model</p>
             </td>
             <td rowspan="2">
                 <p>Data Collection/Generation</p>

@@ -9,13 +9,13 @@
 **Agenda** :
 * Go over what we did, and the things we learned 
 * Discuss next steps 
-* Set new goals for the next 2-week sprint 
+* Set new goals for the next week sprint 
 
 **Updates**:
 * Meeting was originally supposed to be on the 8th, it was moved to today instead 
 
 **Meeting Notes**:
-* 
+* Did updates
 
 **Next Steps:**
 * meet on July 22nd 

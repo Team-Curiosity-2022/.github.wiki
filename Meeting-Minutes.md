@@ -1,6 +1,25 @@
 <p>* indicates meetings with Prof. Rose, the rest are internal team meetings</p>
 
 <details>
+  <summary>Monday, 25 July 2022</summary>
+<br/>
+
+**Attendees**: Valentina, Priyanshi, Meha, Ines
+
+**Agenda** :
+* Individual updates 
+* Talk about the project and our ideas about possible approaches
+* Planning out the next sprint tasks
+
+**Meeting Notes**:
+* 
+
+**Next Steps:**
+* 
+
+</details>
+
+<details>
   <summary>Friday, 15 July 2022</summary>
 <br/>
 

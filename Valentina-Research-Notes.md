@@ -1,6 +1,17 @@
-## CHATBOT: Architecture, Design, & Development
-[Link Here](https://d1wqtxts1xzle7.cloudfront.net/57035006/CHATBOT_thesis_final-with-cover-page-v2.pdf?Expires=1650765976&Signature=O-CfPOTIHwqnPI6Yuc-qcSlctSi0VXcI~DELnghb6~PLJlyGdTm-WsqKWbFMCiLjONl6kdyzT2IPqpH-PcItiCFTg26dGb9-LyAb3rkpagJM0T62AoruhHdsiHkjxDOVKyajAxlBZlwwfX-3NVM0sqDMEP5IPhKAwcK4jXWSSCD7WKTPct6SoCijmXqE2v2WZNVNSp0jnzvpz7QUhfpyLezUHjxWzp-j6Ii~nGGk4Je4mZciC82lkB6Mcrp~ezueCFH4X5fKVpmCgURLnHjJ3A2eFrSf2Pxp75XuFCkOsjRfV4TPb3hpWMa2grhic4lndzPU53TWqVYUQzHVZjdwrQ__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA)
+### A.I. is Mastering Language. Should We Trust What It Says?
+Link to Notes
 
-## A Review of Current Trends in the Development of Chatbot Systems [Currently Not Accessible]
-The main aim of any technological advancement is to lend a helping hand in making lives of humans easy. This is also true for the field of natural language processing. This is also the reason why conversational systems, also called as chatbot systems have gained popularity in the resent times. Chatbot system have been adapted and developed for many different domains. The paper conducts a detailed study of some of the recent chatbot systems/papers developed in different domains. These recent papers have been reviewed while keeping special attention to the type of knowledge given to these systems, the domain for which these systems have been developed, among other parameters in order to understand the recent trends in the development of chatbot systems.
-[Link Here](https://ieeexplore.ieee.org/abstract/document/9074420)
+### Meet GPT-3. It Has Learned to Code (and Blog and Argue)
+Link to Notes
+
+### Language Models are Few-Sht Learners
+Link to Notes
+
+### Process for Adapting Language Models to Society (PALMS) with Values-Targeted Datasets
+Currently Reading
+
+## Research about how to collect/generate data for ML
+### How to collect data for a Machine Learning Model
+The 4 best types of data sources to collect data for a Machine Learning model and their pro’s and con’s
+[Link](https://medium.com/codex/how-to-collect-data-for-a-machine-learning-model-2b152752a15b)
+

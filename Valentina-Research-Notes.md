@@ -1,6 +1,6 @@
 ## General Research
 
-* Prof. Rose's Lectures [Link to Notes]()
+* Prof. Rose's Lectures [Link to Notes](https://share.goodnotes.com/s/UUSUFbD4FrFgiwTkUabpr7#page-10)
 * A.I. is Mastering Language. Should We Trust What It Says? [Link to Notes]()
 * Meet GPT-3. It Has Learned to Code (and Blog and Argue) [Link to Notes]()
 * Language Models are Few-Sht Learners [Link to Notes]()

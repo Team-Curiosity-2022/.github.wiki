@@ -10,9 +10,13 @@
 * Individual updates on data research
 * Brainstorming on how to define Curiosity
 * Outlining questions for Prof. Rose
+* Discuss the internal structure and organization
 
 **Meeting Notes**:
 * Defining curiosity:
+* Questions: 
+  * 
+  * 
   
 **Next Steps:**
 * meet on Tuesday 16, with Prof. Rose

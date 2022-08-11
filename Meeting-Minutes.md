@@ -12,18 +12,10 @@
 * Outlining questions for Prof. Rose
 
 **Meeting Notes**:
-* Focus for the next 2-week sprint is to do research and individually propose a workflow for the project 
-* The team will discuss the proposed workflows during the next meeting and collaborate to create a rough draft together
-* We can run the plan by Prof. Rose during our next meeting with him and get his input on it
-* The following are some examples of data workflows, we should try to be as detailed as is possible at this stage  
-![Screen Shot 2022-07-26 at 1 37 04 PM](https://user-images.githubusercontent.com/49126997/181073786-1f3ab7da-d690-4f03-82e5-bd04308c4259.png)
-
-https://www.researchgate.net/figure/Data-Flow-Diagram-for-the-CERTAIN-Automation-and-Validation-Project_fig1_273096706
-* The goal is to start thinking about how we will implement things, when we say we want to create a dataset, what does the dataset look like? What is the model doing? How is it doing it?
-
+* Defining curiosity:
+  
 **Next Steps:**
-* Update task board 
-* Next meeting is on August 5th 
+* meet on Tuesday 16, with Prof. Rose
 
 </details>
 

@@ -15,4 +15,4 @@
 
 ## How to collect/generate data for ML
 * How to collect data for a Machine Learning Model: The 4 best types of data sources to collect data for a Machine Learning model and their pro’s and con’s [Link](https://medium.com/codex/how-to-collect-data-for-a-machine-learning-model-2b152752a15b)
-* GoEmotions Dataset [Link1](https://www.kaggle.com/datasets/mathurinache/goemotions?resource=download)[Link2](https://paperswithcode.com/dataset/goemotions)
+* GoEmotions Dataset [Link1](https://www.kaggle.com/datasets/mathurinache/goemotions?resource=download)  [Link2](https://paperswithcode.com/dataset/goemotions)

@@ -15,8 +15,12 @@
 **Meeting Notes**:
 * Defining curiosity:
 * Questions: 
-  * 
-  * 
+  * IMPORTANT to clarify: the goal is therapy/mental health or generating curiosity in general?
+  * How do we want to define curiosity? We need to take into consideration some classifying criteria/metrics (e.g Made to Stick?)
+  * Is the beginning of our conversation related to smoking? should we assume smokers that will use the chatbot are curious to engage in a conversation related to smoking and addiction?
+  * Type of data/dataset i.e. format
+  * Could we contact the Ph.D. student that worked on the previous chatbot?
+  * An open-ended question about the model: do we need another model in addition to the generating model to evaluate curiosity?
   
 **Next Steps:**
 * meet on Tuesday 16, with Prof. Rose

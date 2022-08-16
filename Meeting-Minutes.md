@@ -9,7 +9,7 @@
 **Agenda** :
 * Ask Prof. Rose our questions and generally improve our understanding of our project
 
-**Meeting Notes**:
+**Priyanshi's Meeting Notes**:
 * Curiosity 
   * generating general curiosity
   * given a statement given by a person, the goal is to ask questions about what they said 

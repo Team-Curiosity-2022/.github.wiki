@@ -42,13 +42,13 @@
 - a general problem in NLP is the QA problem -> SQUAD 2 dataset
 - given a paragraph, produce q and a
 - given an answer to a q, produce another curios q
-- write a one pager describing our project
 - are we going to generate questions from text, or generate a sequence
 - will we narrow the area or not
   
 **Next Steps:**
 * need to give a selection of times for bi-weekly meetings during the semester 
 * have our final internal meeting for the summer and consolidate our thoughts 
+* write a one pager describing our project
 
 </details>
 

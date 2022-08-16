@@ -1,6 +1,37 @@
 <p>* indicates meetings with Prof. Rose, the rest are internal team meetings</p>
 
 <details>
+  <summary>Wednesday, 16 August 2022 *</summary>
+<br/>
+
+**Attendees**: Valentina, Priyanshi, Meha, Ines, Prof. Rose
+
+**Agenda** :
+* Ask Prof. Rose our questions and generally improve our understanding of our project
+
+**Meeting Notes**:
+* Curiosity 
+  * generating general curiosity
+  * given a statement given by a person, the goal is to ask questions about what they said 
+  * create a series of questions based off of the response the person gave 
+  * we are generating curiosity in the form of the questions we produce, not necessarily invoking curiosity in the person we speak to 
+  * We could come with a list of questions, get responses, and then generate curiosity in the questions we ask the person
+  * We will need to dwell a little but on the psychology of things when defending curiosity in a way we all agree so that we label the dataset  the same way 
+  * we are looking to create questions that have curiosity
+  * curious questions tend to start with why, what caused this, etc
+* there is the question-answering NLP problem, the methods to solve this could be relevant to us 
+* could use this textbook to help us (mainly the first 11 chapters) - https://web.stanford.edu/~jurafsky/slp3/
+* create a page of what our project is, with a definition of curiosity as a starting point
+* are we going to generate questions based on general text? or question answer sequence? 
+* we should think about narrowing our area as opposed to an open area 
+  
+**Next Steps:**
+* need to give a selection of times for bi-weekly meetings during the semester 
+* have our final meeting for the summer and consolidate our thoughts 
+
+</details>
+
+<details>
   <summary>Thursday, 11 August 2022</summary>
 <br/>
 

@@ -27,7 +27,7 @@
   
 **Next Steps:**
 * need to give a selection of times for bi-weekly meetings during the semester 
-* have our final meeting for the summer and consolidate our thoughts 
+* have our final internal meeting for the summer and consolidate our thoughts 
 
 </details>
 

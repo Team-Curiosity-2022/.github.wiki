@@ -24,6 +24,27 @@
 * create a page of what our project is, with a definition of curiosity as a starting point
 * are we going to generate questions based on general text? or question answer sequence? 
 * we should think about narrowing our area as opposed to an open area 
+
+**Ines' Meeting Notes**
+- can be general curiosity, not related to smoking, but we may want it to be related
+- given a few statements (reaction to a stimulation to speak i.e. an opening question), ask questions related to  what they said that represent curiosity 
+- need to build a machine that comes up with a series of questions
+- machine should be curious about what person says, not person being curious/reflect on what machine asks
+- want the computer to be curious
+- "someone just told me this, give me a good question to ask"
+- simple i.e. "what do you mean by x", reflective/curios "is this related to y that you mentioned before"
+- we will curate a bunch of opening questions, and then get an answer, and then ask more CURIOS questions (reflect upon answer)
+- need to define curiosity for our metric purposes and labelling purposes
+-  need to define what questions exhibit curiosity
+- our machine should be able to relate, associate, and reflect
+- frame dataset as pieces of conversations rather than question answer sets
+- the INITIAL question, could be our own or we could use GPT and judge which qs r best
+- a general problem in NLP is the QA problem -> SQUAD 2 dataset
+- given a paragraph, produce q and a
+- given an answer to a q, produce another curios q
+- write a one pager describing our project
+- are we going to generate questions from text, or generate a sequence
+- will we narrow the area or not
   
 **Next Steps:**
 * need to give a selection of times for bi-weekly meetings during the semester 

@@ -1,10 +1,10 @@
 ## General Research
 
 * Prof. Rose's Lectures [Link to Notes](https://share.goodnotes.com/s/UUSUFbD4FrFgiwTkUabpr7#page-10)
-* A.I. is Mastering Language. Should We Trust What It Says? [Link to Notes]()
-* Meet GPT-3. It Has Learned to Code (and Blog and Argue) [Link to Notes]()
-* Language Models are Few-Sht Learners [Link to Notes]()
-* Process for Adapting Language Models to Society (PALMS) with Values-Targeted Datasets [Currently Reading]()
+* A.I. is Mastering Language. Should We Trust What It Says? [Link to Notes](https://drive.google.com/file/d/1a5-H2AQuyerAsWnenuc3iPmKxKvOMMqn/view?usp=sharing)
+* Meet GPT-3. It Has Learned to Code (and Blog and Argue) [Link to Notes](https://drive.google.com/file/d/1iyorUSnWai1j2YoGXsfCgHi9GQTAt0vg/view?usp=sharing)
+* Language Models are Few-Sht Learners [Link to Notes](https://drive.google.com/file/d/1jdp_smh-X2Yy1ZyYrBJ9w8lx9H7Ji4SZ/view?usp=sharing)
+* Process for Adapting Language Models to Society (PALMS) with Values-Targeted Datasets [Currently Reading](https://drive.google.com/file/d/1mQXrsdh24Eo-wtRKWbyfiXGXcJlje8Sq/view?usp=sharing)
 
 ## Curiosity Articles
 * Made to Stick [Link to Book](https://en.wikipedia.org/wiki/Made_to_Stick)

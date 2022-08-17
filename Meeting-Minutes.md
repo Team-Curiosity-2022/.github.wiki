@@ -1,7 +1,19 @@
 <p>* indicates meetings with Prof. Rose, the rest are internal team meetings</p>
+<details>
+  <summary>Wednesday, 17 August 2022 </summary>
+<br/>
+**Attendees**: Valentina, Priyanshi, Meha, Ines
+
+**Agenda** :
+* Decide when to meet Prof. Rose in early September - pick 2/3 dates and times
+* Select time availabilities for recurring meetings during Fall Semester
+* Write the first draft of Project Requirements
+* Email Prof. Rose with all of the above info
+
+</details>
 
 <details>
-  <summary>Wednesday, 16 August 2022 *</summary>
+  <summary>Tuesday, 16 August 2022 *</summary>
 <br/>
 
 **Attendees**: Valentina, Priyanshi, Meha, Ines, Prof. Rose
@@ -44,7 +56,14 @@
 - given an answer to a q, produce another curios q
 - are we going to generate questions from text, or generate a sequence
 - will we narrow the area or not
-  
+
+**Valentina' Meeting Notes**
+- Based on a human answer we want the computer to be curious about that answer and generate a series of relevant questions about it
+- Create a bunch of static questions for introduction; gather human answers and then generate questions that exhibit machine curiosity towards the answers 
+- Narrow the scope - talk about smoking or another topic as long as you have a precise setting will make things easier (research datasets before picking one)
+- Question answering problem in NLP
+- Write the project scope on one page with a definition of curiosity and narrow area of conversation down
+
 **Next Steps:**
 * need to give a selection of times for bi-weekly meetings during the semester 
 * have our final internal meeting for the summer and consolidate our thoughts 

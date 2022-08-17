@@ -1,7 +1,8 @@
 <p>* indicates meetings with Prof. Rose, the rest are internal team meetings</p>
 <details>
-  <summary>Wednesday, 17 August 2022 </summary>
+  <summary>Thursday, 18 August 2022 </summary>
 <br/>
+
 **Attendees**: Valentina, Priyanshi, Meha, Ines
 
 **Agenda** :

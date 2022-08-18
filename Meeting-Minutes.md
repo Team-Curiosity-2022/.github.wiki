@@ -11,6 +11,13 @@
 * Write the first draft of Project Requirements
 * Email Prof. Rose with all of the above info
 
+**Meeting Notes** :
+* Emailed Prof. Rose with time availabilities: Mondays 6-7pm, Thursdays 1-3pm, Fridays 5-7pm
+* Created Project Requirements document https://docs.google.com/document/d/1qCyW_sXJu3lgFi0lKfNISXN5nfTgz4B8L1pxl70kYd8/edit?usp=sharing
+
+**Next Steps** :
+* Fill in the draft of Project Requirements and potentially meet on the 24th of August
+
 </details>
 
 <details>

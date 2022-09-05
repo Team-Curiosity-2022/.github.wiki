@@ -41,6 +41,7 @@ liking: people who ask more questions, particularly follow-up questions, are bet
 
 -  [#MeTooMaastricht: Building a chatbot to assist
 survivors of sexual harassment](https://arxiv.org/pdf/1909.02809.pdf)
+- [Designing Personality-Adaptive Conversational Agents for Mental Health Care](https://link.springer.com/article/10.1007/s10796-022-10254-9)
  
 ### Existing Datasets
 -  [The Standford Question Answering Dataset (SQuAD)](https://rajpurkar.github.io/SQuAD-explorer/)

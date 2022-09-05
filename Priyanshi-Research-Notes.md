@@ -44,7 +44,7 @@ survivors of sexual harassment](https://arxiv.org/pdf/1909.02809.pdf)
 - [Designing Personality-Adaptive Conversational Agents for Mental Health Care](https://link.springer.com/article/10.1007/s10796-022-10254-9)
  
 ### Existing Datasets
-- [SNAP: Counseling Conversation Analysis][http://snap.stanford.edu/counseling/]
+- [SNAP: Counseling Conversation Analysis](http://snap.stanford.edu/counseling/)
    - “SMS texting-based counseling service where people in crisis (depression, self-harm, suicidal thoughts, anxiety, etc.), engage in therapeutic conversations with counselors. The data contains millions of messages from eighty thousand counseling conversations conducted by hundreds of counselors over the course of one year.” 
 -  [The Standford Question Answering Dataset (SQuAD)](https://rajpurkar.github.io/SQuAD-explorer/)
    - "reading comprehension dataset, consisting of questions posed by crowd workers on a set of Wikipedia articles, where the answer to every question is a segment of text, or span, from the corresponding reading passage"

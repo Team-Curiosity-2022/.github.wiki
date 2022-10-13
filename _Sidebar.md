@@ -20,6 +20,6 @@
 
 # Implementation
 
-[Task Board](https://github.com/orgs/Team-Curiosity-2022/projects/1/views/2)
+[Task Board](https://github.com/orgs/Team-Curiosity-2022/projects/2/views/1)
 
 [Implementation Plan](Implementation-Plan)

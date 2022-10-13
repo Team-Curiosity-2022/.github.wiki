@@ -1,4 +1,30 @@
 <p>* indicates meetings with Prof. Rose, the rest are internal team meetings</p>
+
+<details>
+  <summary>Thursday, 13 October 2022 </summary>
+<br/>
+
+**Attendees**: Valentina, Priyanshi, Meha, Ines, Prof.Rose
+
+**Agenda** :
+* We should split up roles
+  * Valentina wants to be prolific.co expert
+  * GPT-3 expert (0 shot especially)
+  * GPT-2 expert
+  * Hugging Face try not OpenAI
+  * Fine tune using train 
+  * Team Lead / Manager
+  * Meha Gradio expert 
+  * 0 shot gpt-3 can be used to generate curious questions
+  * Need someone to make questions and someone to qa the label
+  * Github repo for just good data
+
+
+**Next Steps** :
+* Update github
+
+</details>
+
 <details>
   <summary>Thursday, 18 August 2022 </summary>
 <br/>

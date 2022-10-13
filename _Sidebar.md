@@ -4,7 +4,7 @@
 
 [Meeting Minutes](Meeting-Minutes)
 
-[Sprint Planning](Sprint-Planning)
+[Sprint Planning](https://docs.google.com/document/d/1xvcZniYflJ5MVUnup1zAIpKj-z-D64vPxO8X44WUh04/edit?usp=sharing)
 
 [All Task Boards](https://github.com/orgs/Team-Curiosity-2022/projects?type=beta)
 

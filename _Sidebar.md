@@ -15,3 +15,7 @@
 - [Valentina's Research Notes](Valentina-Research-Notes)
 - [Ines's Research Notes](Ines-Research-Notes)
 - [Priyanshi's Research Notes](Priyanshi-Research-Notes)
+
+# Implementation
+
+[Implementation Plan](Implementation-Plan)

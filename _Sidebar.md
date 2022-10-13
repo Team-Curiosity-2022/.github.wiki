@@ -4,6 +4,8 @@
 
 [Meeting Minutes](Meeting-Minutes)
 
+[Sprint Planning](Sprint-Planning)
+
 [All Task Boards](https://github.com/orgs/Team-Curiosity-2022/projects?type=beta)
 
 # Background Research
@@ -17,5 +19,7 @@
 - [Priyanshi's Research Notes](Priyanshi-Research-Notes)
 
 # Implementation
+
+[Task Board](https://github.com/orgs/Team-Curiosity-2022/projects/1/views/2)
 
 [Implementation Plan](Implementation-Plan)
